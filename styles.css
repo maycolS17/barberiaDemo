@@ -22,14 +22,18 @@
   box-sizing: border-box;
 }
 
-html,
-body {
+html {
   height: 100%;
+}
+body {
+  min-height: 100%;
   margin: 0;
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
   background: var(--bg-dark);
   color: var(--text-primary);
   scroll-behavior: smooth;
+  display: flex;
+  flex-direction: column;
 }
 
 a {
@@ -1102,10 +1106,11 @@ a {
 
 /* Footer */
 .footer {
-  border-top: 1px solid rgba(255, 255, 255, 0.05);
-  padding: 40px 0 20px;
+  border-top: 2px solid var(--accent);
+  padding: 50px 0 20px;
   margin-top: 60px;
-  background: #0a0a0c;
+  background: #0d0d12;
+  position: relative;
 }
 .footer-grid {
   display: grid;
@@ -1191,8 +1196,9 @@ a {
   margin-top: 2px;
 }
 .footer-bottom {
-  border-top: 1px solid rgba(255, 255, 255, 0.04);
-  padding-top: 20px;
+  border-top: 1px solid rgba(207, 161, 92, 0.12);
+  padding-top: 24px;
+  margin-top: 15px;
   text-align: center;
 }
 .footer-bottom p {

@@ -1,94 +1,72 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Barbería Elite - La mejor barbería de la ciudad. Cortes modernos, barberos profesionales y un ambiente único. Reserva tu cita ahora."
-    />
-    <title>Barbería Elite | Cortes Premium & Estilo</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <!-- Preloader -->
-    <div id="preloader" class="preloader">
-      <div class="preloader-inner">
-        <div class="scissors-icon">✂</div>
-        <span class="preloader-text">BARBERÍA ELITE</span>
-      </div>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Barbería Elite - La mejor barbería de la ciudad. Cortes modernos, barberos profesionales y un ambiente único. Reserva tu cita ahora." />
+  <title>Barbería Elite | Cortes Premium & Estilo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Preloader -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-inner">
+      <div class="scissors-icon">✂</div>
+      <span class="preloader-text">BARBERÍA ELITE</span>
     </div>
+  </div>
 
-    <!-- Navigation -->
-    <nav id="navbar" class="navbar">
-      <div class="nav-container">
-        <a href="#inicio" class="nav-logo" id="nav-logo">
-          <span class="logo-icon">✂</span>
-          <span class="logo-text"
-            >BARBERÍA<span class="logo-accent">ELITE</span></span
-          >
-        </a>
-        <ul class="nav-menu" id="nav-menu">
-          <li>
-            <a href="#inicio" class="nav-link active" data-section="inicio"
-              >Inicio</a
-            >
-          </li>
-          <li>
-            <a href="#cortes" class="nav-link" data-section="cortes">Cortes</a>
-          </li>
-          <li>
-            <a href="#barberos" class="nav-link" data-section="barberos"
-              >Barberos</a
-            >
-          </li>
-          <li>
-            <a href="#nosotros" class="nav-link" data-section="nosotros"
-              >Nosotros</a
-            >
-          </li>
-          <li>
-            <a href="#reservar" class="nav-link nav-cta" data-section="reservar"
-              >Reservar Cita</a
-            >
-          </li>
-          <li>
-            <a href="dashboard.html" class="nav-link" data-section="dashboard"
-              ><i class="fas fa-chart-line"></i> Panel</a
-            >
-          </li>
-          <li>
-            <a href="dashboard.html" class="nav-link nav-login-btn"
-              ><i class="fas fa-lock"></i> Entrar</a
-            >
-          </li>
-        </ul>
-        <button
-          class="nav-toggle"
-          id="nav-toggle"
-          aria-label="Toggle navigation"
-        >
-          <span class="hamburger-line"></span>
-          <span class="hamburger-line"></span>
-          <span class="hamburger-line"></span>
-        </button>
-      </div>
-    </nav>
+  <!-- Navigation -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo" id="nav-logo">
+        <span class="logo-icon">✂</span>
+        <span class="logo-text">BARBERÍA<span class="logo-accent">ELITE</span></span>
+      </a>
+      <ul class="nav-menu" id="nav-menu">
+        <li>
+          <a href="#inicio" class="nav-link active" data-section="inicio">Inicio</a>
+        </li>
+        <li>
+          <a href="#cortes" class="nav-link" data-section="cortes">Cortes</a>
+        </li>
+        <li>
+          <a href="#barberos" class="nav-link" data-section="barberos">Barberos</a>
+        </li>
+        <li>
+          <a href="#nosotros" class="nav-link" data-section="nosotros">Nosotros</a>
+        </li>
+        <li>
+          <a href="#reservar" class="nav-link nav-cta" data-section="reservar">Reservar Cita</a>
+        </li>
+        <li>
+          <a href="dashboard.html" class="nav-link" data-section="dashboard"><i class="fas fa-chart-line"></i> Panel</a>
+        </li>
+        <li>
+          <a href="dashboard.html" class="nav-link nav-login-btn"><i class="fas fa-lock"></i> Entrar</a>
+        </li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </nav>
 
-    <!-- Home View -->
-    <main id="home-view" class="view">
-      <!-- Hero Section -->
-      <section id="inicio" class="hero">
+  <!-- Home View -->
+  <main id="home-view" class="view">
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
       <div class="hero-bg-overlay"></div>
       <div class="hero-particles" id="hero-particles"></div>
       <div class="hero-content">
@@ -116,8 +94,7 @@
         </div>
         <div class="hero-stats" data-aos="fade-up" data-aos-delay="600">
           <div class="stat">
-            <span class="stat-number" data-target="5000">0</span
-            ><span class="stat-plus">+</span>
+            <span class="stat-number" data-target="5000">0</span><span class="stat-plus">+</span>
             <span class="stat-label">Clientes Felices</span>
           </div>
           <div class="stat-divider"></div>
@@ -142,9 +119,7 @@
     <section id="cortes" class="section cortes-section">
       <div class="container">
         <div class="section-header">
-          <span class="section-tag"
-            ><i class="fas fa-cut"></i> NUESTROS SERVICIOS</span
-          >
+          <span class="section-tag"><i class="fas fa-cut"></i> NUESTROS SERVICIOS</span>
           <h2 class="section-title">
             Cortes & <span class="text-accent">Estilos</span>
           </h2>
@@ -163,9 +138,7 @@
     <section id="barberos" class="section barberos-section">
       <div class="container">
         <div class="section-header">
-          <span class="section-tag"
-            ><i class="fas fa-user-tie"></i> EQUIPO PROFESIONAL</span
-          >
+          <span class="section-tag"><i class="fas fa-user-tie"></i> EQUIPO PROFESIONAL</span>
           <h2 class="section-title">
             Nuestros <span class="text-accent">Barberos</span>
           </h2>
@@ -186,18 +159,12 @@
         <div class="about-grid">
           <div class="about-images">
             <div class="about-img-main">
-              <img
-                src="https://images.unsplash.com/photo-1585747860019-8ae6a55d7464?w=600&h=750&fit=crop"
-                alt="Interior de Barbería Elite"
-                loading="lazy"
-              />
+              <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=80"
+                alt="Interior de Barbería Elite" loading="lazy" />
             </div>
             <div class="about-img-secondary">
-              <img
-                src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=400&h=500&fit=crop"
-                alt="Barbero trabajando"
-                loading="lazy"
-              />
+              <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=400&h=500&fit=crop"
+                alt="Barbero trabajando" loading="lazy" />
             </div>
             <div class="about-experience-badge">
               <span class="exp-number">8+</span>
@@ -205,9 +172,7 @@
             </div>
           </div>
           <div class="about-content">
-            <span class="section-tag"
-              ><i class="fas fa-info-circle"></i> SOBRE NOSOTROS</span
-            >
+            <span class="section-tag"><i class="fas fa-info-circle"></i> SOBRE NOSOTROS</span>
             <h2 class="section-title text-left">
               La Barbería que <span class="text-accent">Redefine</span> el
               Estilo
@@ -274,456 +239,396 @@
         </div>
       </div>
     </section>
-    </main>
+  </main>
 
-    <!-- Detail View -->
-    <section id="detail-view" class="view detail-section hidden">
-      <div class="container">
-        <div class="detail-header">
-          <a href="#/" class="btn btn-outline back-btn">
-            <i class="fas fa-arrow-left"></i>
-            <span>Volver a Servicios</span>
-          </a>
+  <!-- Detail View -->
+  <section id="detail-view" class="view detail-section hidden">
+    <div class="container">
+      <div class="detail-header">
+        <a href="#/" class="btn btn-outline back-btn">
+          <i class="fas fa-arrow-left"></i>
+          <span>Volver a Servicios</span>
+        </a>
+      </div>
+
+      <div class="detail-grid">
+        <div class="detail-image-wrapper">
+          <img id="detail-img" src="" alt="Corte Detalle">
         </div>
-        
-        <div class="detail-grid">
-          <div class="detail-image-wrapper">
-            <img id="detail-img" src="" alt="Corte Detalle">
+        <div class="detail-content glass-card">
+          <div class="detail-title-row">
+            <h2 id="detail-title" class="detail-title">Nombre del Corte</h2>
+            <div class="detail-price-badge">
+              <span id="detail-price">$0.00</span>
+            </div>
           </div>
-          <div class="detail-content glass-card">
-            <div class="detail-title-row">
-              <h2 id="detail-title" class="detail-title">Nombre del Corte</h2>
-              <div class="detail-price-badge">
-                <span id="detail-price">$0.00</span>
+
+          <div class="detail-meta">
+            <span class="meta-item"><i class="fas fa-clock"></i> <span id="detail-duration">0 min</span></span>
+          </div>
+
+          <p id="detail-desc" class="detail-description">
+            Descripción completa del corte y estilizado.
+          </p>
+
+          <!-- Specialist Barber Card -->
+          <div class="detail-specialist">
+            <h3 class="specialist-heading"><i class="fas fa-certificate"></i> Barbero Especialista</h3>
+            <div class="specialist-card">
+              <img id="specialist-img" src="" alt="Especialista" class="specialist-avatar">
+              <div class="specialist-info">
+                <h4 id="specialist-name">Nombre Barbero</h4>
+                <span id="specialist-role" class="specialist-role">Master Barber</span>
+                <p id="specialist-bio" class="specialist-bio">Bio corta del barbero.</p>
               </div>
             </div>
-            
-            <div class="detail-meta">
-              <span class="meta-item"><i class="fas fa-clock"></i> <span id="detail-duration">0 min</span></span>
-            </div>
-            
-            <p id="detail-desc" class="detail-description">
-              Descripción completa del corte y estilizado.
-            </p>
-            
-            <!-- Specialist Barber Card -->
-            <div class="detail-specialist">
-              <h3 class="specialist-heading"><i class="fas fa-certificate"></i> Barbero Especialista</h3>
-              <div class="specialist-card">
-                <img id="specialist-img" src="" alt="Especialista" class="specialist-avatar">
-                <div class="specialist-info">
-                  <h4 id="specialist-name">Nombre Barbero</h4>
-                  <span id="specialist-role" class="specialist-role">Master Barber</span>
-                  <p id="specialist-bio" class="specialist-bio">Bio corta del barbero.</p>
-                </div>
-              </div>
-            </div>
-            
-            <div class="detail-actions">
-              <button id="detail-reserve-btn" class="btn btn-primary btn-block">
-                <span>Reservar Servicio Ahora</span>
-                <i class="fas fa-calendar-check"></i>
-              </button>
-            </div>
+          </div>
+
+          <div class="detail-actions">
+            <button id="detail-reserve-btn" class="btn btn-primary btn-block">
+              <span>Reservar Servicio Ahora</span>
+              <i class="fas fa-calendar-check"></i>
+            </button>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Dashboard View -->
-    <section id="dashboard-view" class="view dashboard-section hidden">
-      <div class="container">
-        <div class="dashboard-header-row">
-          <div>
-            <span class="section-tag"><i class="fas fa-cog"></i> PANEL DE CONTROL</span>
-            <h2 class="dashboard-title">Dashboard Barbería</h2>
-          </div>
-          <button id="dashboard-logout" class="btn btn-outline">
-            <i class="fas fa-sign-out-alt"></i> Cerrar Sesión
-          </button>
+  <!-- Dashboard View -->
+  <section id="dashboard-view" class="view dashboard-section hidden">
+    <div class="container">
+      <div class="dashboard-header-row">
+        <div>
+          <span class="section-tag"><i class="fas fa-cog"></i> PANEL DE CONTROL</span>
+          <h2 class="dashboard-title">Dashboard Barbería</h2>
         </div>
+        <button id="dashboard-logout" class="btn btn-outline">
+          <i class="fas fa-sign-out-alt"></i> Cerrar Sesión
+        </button>
+      </div>
 
-        <!-- Dashboard Stats Grid -->
-        <div class="dashboard-stats-grid">
-          <div class="stat-card glass-card">
-            <div class="stat-card-icon"><i class="fas fa-calendar-check"></i></div>
-            <div class="stat-card-info">
-              <span class="stat-card-label">Citas Totales</span>
-              <h3 id="stat-total-appointments" class="stat-card-value">0</h3>
-            </div>
-          </div>
-          <div class="stat-card glass-card">
-            <div class="stat-card-icon"><i class="fas fa-hand-holding-usd"></i></div>
-            <div class="stat-card-info">
-              <span class="stat-card-label">Ingresos Proyectados</span>
-              <h3 id="stat-projected-revenue" class="stat-card-value">$0.00</h3>
-            </div>
-          </div>
-          <div class="stat-card glass-card">
-            <div class="stat-card-icon"><i class="fas fa-wallet"></i></div>
-            <div class="stat-card-info">
-              <span class="stat-card-label">Pagos Online</span>
-              <h3 id="stat-online-payments" class="stat-card-value">$0.00</h3>
-            </div>
+      <!-- Dashboard Stats Grid -->
+      <div class="dashboard-stats-grid">
+        <div class="stat-card glass-card">
+          <div class="stat-card-icon"><i class="fas fa-calendar-check"></i></div>
+          <div class="stat-card-info">
+            <span class="stat-card-label">Citas Totales</span>
+            <h3 id="stat-total-appointments" class="stat-card-value">0</h3>
           </div>
         </div>
-
-        <div class="dashboard-content-grid">
-          <!-- Column: Barber management -->
-          <div class="dashboard-panel glass-card">
-            <div class="panel-header">
-              <h3><i class="fas fa-users-cog"></i> Estado de Barberos</h3>
-              <p>Activa o desactiva la disponibilidad del personal</p>
-            </div>
-            <div class="dashboard-barbers-list" id="dashboard-barbers-list">
-              <!-- Barber control elements in JS -->
-            </div>
+        <div class="stat-card glass-card">
+          <div class="stat-card-icon"><i class="fas fa-hand-holding-usd"></i></div>
+          <div class="stat-card-info">
+            <span class="stat-card-label">Ingresos Proyectados</span>
+            <h3 id="stat-projected-revenue" class="stat-card-value">$0.00</h3>
           </div>
-
-          <!-- Column: Reservations table -->
-          <div class="dashboard-panel glass-card panel-wide">
-            <div class="panel-header">
-              <h3><i class="fas fa-receipt"></i> Citas Agendadas</h3>
-              <p>Listado de reservas vigentes y estado de pago</p>
-            </div>
-            <div class="table-responsive">
-              <table class="appointments-table">
-                <thead>
-                  <tr>
-                    <th>Cliente</th>
-                    <th>Servicio</th>
-                    <th>Barbero</th>
-                    <th>Fecha / Hora</th>
-                    <th>Estado de Pago</th>
-                  </tr>
-                </thead>
-                <tbody id="dashboard-appointments-list">
-                  <!-- Dynamic rows in JS -->
-                </tbody>
-              </table>
-            </div>
+        </div>
+        <div class="stat-card glass-card">
+          <div class="stat-card-icon"><i class="fas fa-wallet"></i></div>
+          <div class="stat-card-info">
+            <span class="stat-card-label">Pagos Online</span>
+            <h3 id="stat-online-payments" class="stat-card-value">$0.00</h3>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- Booking Section (Modal Overlay) -->
-    <div id="reservar" class="booking-modal-overlay hidden">
-      <div class="booking-modal-container glass-card">
-        <button id="close-booking" class="close-booking-btn" aria-label="Cerrar"><i class="fas fa-times"></i></button>
-        <div class="booking-modal-content">
-          <div class="section-header">
-            <span class="section-tag"
-              ><i class="fas fa-calendar-check"></i> AGENDA TU CITA</span
-            >
-            <h2 class="section-title">
-              Reserva tu <span class="text-accent">Cita</span>
-            </h2>
-            <p class="section-desc">
-              Selecciona el servicio, elige tu barbero favorito y reserva en
-              segundos.
-            </p>
+      <div class="dashboard-content-grid">
+        <!-- Column: Barber management -->
+        <div class="dashboard-panel glass-card">
+          <div class="panel-header">
+            <h3><i class="fas fa-users-cog"></i> Estado de Barberos</h3>
+            <p>Activa o desactiva la disponibilidad del personal</p>
           </div>
-          <div class="booking-container">
-            <div class="booking-info">
-              <div class="booking-info-card glass-card">
-                <div class="info-card-icon">
-                  <i class="fas fa-map-marker-alt"></i>
-                </div>
-                <h4>Ubicación</h4>
-                <p>Calle Principal #123, Centro</p>
+          <div class="dashboard-barbers-list" id="dashboard-barbers-list">
+            <!-- Barber control elements in JS -->
+          </div>
+        </div>
+
+        <!-- Column: Reservations table -->
+        <div class="dashboard-panel glass-card panel-wide">
+          <div class="panel-header">
+            <h3><i class="fas fa-receipt"></i> Citas Agendadas</h3>
+            <p>Listado de reservas vigentes y estado de pago</p>
+          </div>
+          <div class="table-responsive">
+            <table class="appointments-table">
+              <thead>
+                <tr>
+                  <th>Cliente</th>
+                  <th>Servicio</th>
+                  <th>Barbero</th>
+                  <th>Fecha / Hora</th>
+                  <th>Estado de Pago</th>
+                </tr>
+              </thead>
+              <tbody id="dashboard-appointments-list">
+                <!-- Dynamic rows in JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Section (Modal Overlay) -->
+  <div id="reservar" class="booking-modal-overlay hidden">
+    <div class="booking-modal-container glass-card">
+      <button id="close-booking" class="close-booking-btn" aria-label="Cerrar"><i class="fas fa-times"></i></button>
+      <div class="booking-modal-content">
+        <div class="section-header">
+          <span class="section-tag"><i class="fas fa-calendar-check"></i> AGENDA TU CITA</span>
+          <h2 class="section-title">
+            Reserva tu <span class="text-accent">Cita</span>
+          </h2>
+          <p class="section-desc">
+            Selecciona el servicio, elige tu barbero favorito y reserva en
+            segundos.
+          </p>
+        </div>
+        <div class="booking-container">
+          <div class="booking-info">
+            <div class="booking-info-card glass-card">
+              <div class="info-card-icon">
+                <i class="fas fa-map-marker-alt"></i>
               </div>
-              <div class="booking-info-card glass-card">
-                <div class="info-card-icon"><i class="fas fa-phone-alt"></i></div>
-                <h4>Teléfono</h4>
-                <p>+1 (234) 567-8900</p>
+              <h4>Ubicación</h4>
+              <p>Calle Principal #123, Centro</p>
+            </div>
+            <div class="booking-info-card glass-card">
+              <div class="info-card-icon"><i class="fas fa-phone-alt"></i></div>
+              <h4>Teléfono</h4>
+              <p>+1 (234) 567-8900</p>
+            </div>
+            <div class="booking-info-card glass-card">
+              <div class="info-card-icon"><i class="fas fa-envelope"></i></div>
+              <h4>Email</h4>
+              <p>info@barberiaelite.com</p>
+            </div>
+            <div class="booking-info-card glass-card">
+              <div class="info-card-icon"><i class="fab fa-instagram"></i></div>
+              <h4>Instagram</h4>
+              <p>@barberiaelite</p>
+            </div>
+          </div>
+          <form class="booking-form glass-card" id="booking-form">
+            <div class="form-header">
+              <h3><i class="fas fa-scissors"></i> Formulario de Reserva</h3>
+              <p>Completa los datos para agendar tu cita</p>
+            </div>
+
+            <!-- Step Indicators -->
+            <div class="form-steps">
+              <div class="step active" data-step="1">
+                <div class="step-circle">1</div>
+                <span>Datos</span>
               </div>
-              <div class="booking-info-card glass-card">
-                <div class="info-card-icon"><i class="fas fa-envelope"></i></div>
-                <h4>Email</h4>
-                <p>info@barberiaelite.com</p>
+              <div class="step-line"></div>
+              <div class="step" data-step="2">
+                <div class="step-circle">2</div>
+                <span>Servicio</span>
               </div>
-              <div class="booking-info-card glass-card">
-                <div class="info-card-icon"><i class="fab fa-instagram"></i></div>
-                <h4>Instagram</h4>
-                <p>@barberiaelite</p>
+              <div class="step-line"></div>
+              <div class="step" data-step="3">
+                <div class="step-circle">3</div>
+                <span>Fecha</span>
               </div>
             </div>
-            <form class="booking-form glass-card" id="booking-form">
-              <div class="form-header">
-                <h3><i class="fas fa-scissors"></i> Formulario de Reserva</h3>
-                <p>Completa los datos para agendar tu cita</p>
-              </div>
 
-              <!-- Step Indicators -->
-              <div class="form-steps">
-                <div class="step active" data-step="1">
-                  <div class="step-circle">1</div>
-                  <span>Datos</span>
-                </div>
-                <div class="step-line"></div>
-                <div class="step" data-step="2">
-                  <div class="step-circle">2</div>
-                  <span>Servicio</span>
-                </div>
-                <div class="step-line"></div>
-                <div class="step" data-step="3">
-                  <div class="step-circle">3</div>
-                  <span>Fecha</span>
-                </div>
+            <!-- Step 1: Personal Data -->
+            <div class="form-step-content active" id="form-step-1">
+              <div class="form-group">
+                <label for="client-name"><i class="fas fa-user"></i> Nombre Completo</label>
+                <input type="text" id="client-name" name="nombre" placeholder="Ej: Juan Pérez" required />
               </div>
-
-              <!-- Step 1: Personal Data -->
-              <div class="form-step-content active" id="form-step-1">
+              <div class="form-row">
                 <div class="form-group">
-                  <label for="client-name"
-                    ><i class="fas fa-user"></i> Nombre Completo</label
-                  >
-                  <input
-                    type="text"
-                    id="client-name"
-                    name="nombre"
-                    placeholder="Ej: Juan Pérez"
-                    required
-                  />
+                  <label for="client-phone"><i class="fas fa-phone"></i> Teléfono</label>
+                  <input type="tel" id="client-phone" name="telefono" placeholder="Ej: +1 234 567 8900" required />
                 </div>
-                <div class="form-row">
-                  <div class="form-group">
-                    <label for="client-phone"
-                      ><i class="fas fa-phone"></i> Teléfono</label
-                    >
-                    <input
-                      type="tel"
-                      id="client-phone"
-                      name="telefono"
-                      placeholder="Ej: +1 234 567 8900"
-                      required
-                    />
-                  </div>
-                  <div class="form-group">
-                    <label for="client-email"
-                      ><i class="fas fa-envelope"></i> Email (Opcional)</label
-                    >
-                    <input
-                      type="email"
-                      id="client-email"
-                      name="email"
-                      placeholder="tu@email.com"
-                    />
-                  </div>
+                <div class="form-group">
+                  <label for="client-email"><i class="fas fa-envelope"></i> Email (Opcional)</label>
+                  <input type="email" id="client-email" name="email" placeholder="tu@email.com" />
                 </div>
               </div>
+            </div>
 
-              <!-- Step 2: Service Selection -->
-              <div class="form-step-content" id="form-step-2">
+            <!-- Step 2: Service Selection -->
+            <div class="form-step-content" id="form-step-2">
+              <div class="form-group">
+                <label for="service-select"><i class="fas fa-cut"></i> Servicio</label>
+                <select id="service-select" name="servicio" required>
+                  <option value="">Selecciona un servicio</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="barber-select"><i class="fas fa-user-tie"></i> Barbero</label>
+                <select id="barber-select" name="barbero" required>
+                  <option value="">Selecciona un barbero</option>
+                </select>
+              </div>
+              <div id="selected-service-preview" class="selected-service-preview hidden">
+                <!-- Dynamic preview -->
+              </div>
+            </div>
+
+            <!-- Step 3: Date & Time -->
+            <div class="form-step-content" id="form-step-3">
+              <div class="form-row">
                 <div class="form-group">
-                  <label for="service-select"
-                    ><i class="fas fa-cut"></i> Servicio</label
-                  >
-                  <select id="service-select" name="servicio" required>
-                    <option value="">Selecciona un servicio</option>
+                  <label for="booking-date"><i class="fas fa-calendar"></i> Fecha</label>
+                  <input type="date" id="booking-date" name="fecha" required />
+                </div>
+                <div class="form-group">
+                  <label for="booking-time"><i class="fas fa-clock"></i> Hora</label>
+                  <select id="booking-time" name="hora" required>
+                    <option value="">Selecciona una hora</option>
+                    <option value="09:00">09:00 AM</option>
+                    <option value="09:30">09:30 AM</option>
+                    <option value="10:00">10:00 AM</option>
+                    <option value="10:30">10:30 AM</option>
+                    <option value="11:00">11:00 AM</option>
+                    <option value="11:30">11:30 AM</option>
+                    <option value="12:00">12:00 PM</option>
+                    <option value="12:30">12:30 PM</option>
+                    <option value="13:00">01:00 PM</option>
+                    <option value="13:30">01:30 PM</option>
+                    <option value="14:00">02:00 PM</option>
+                    <option value="14:30">02:30 PM</option>
+                    <option value="15:00">03:00 PM</option>
+                    <option value="15:30">03:30 PM</option>
+                    <option value="16:00">04:00 PM</option>
+                    <option value="16:30">04:30 PM</option>
+                    <option value="17:00">05:00 PM</option>
+                    <option value="17:30">05:30 PM</option>
+                    <option value="18:00">06:00 PM</option>
+                    <option value="18:30">06:30 PM</option>
+                    <option value="19:00">07:00 PM</option>
+                    <option value="19:30">07:30 PM</option>
                   </select>
                 </div>
-                <div class="form-group">
-                  <label for="barber-select"
-                    ><i class="fas fa-user-tie"></i> Barbero</label
-                  >
-                  <select id="barber-select" name="barbero" required>
-                    <option value="">Selecciona un barbero</option>
-                  </select>
-                </div>
-                <div
-                  id="selected-service-preview"
-                  class="selected-service-preview hidden"
-                >
-                  <!-- Dynamic preview -->
-                </div>
               </div>
-
-              <!-- Step 3: Date & Time -->
-              <div class="form-step-content" id="form-step-3">
-                <div class="form-row">
-                  <div class="form-group">
-                    <label for="booking-date"
-                      ><i class="fas fa-calendar"></i> Fecha</label
-                    >
-                    <input type="date" id="booking-date" name="fecha" required />
-                  </div>
-                  <div class="form-group">
-                    <label for="booking-time"
-                      ><i class="fas fa-clock"></i> Hora</label
-                    >
-                    <select id="booking-time" name="hora" required>
-                      <option value="">Selecciona una hora</option>
-                      <option value="09:00">09:00 AM</option>
-                      <option value="09:30">09:30 AM</option>
-                      <option value="10:00">10:00 AM</option>
-                      <option value="10:30">10:30 AM</option>
-                      <option value="11:00">11:00 AM</option>
-                      <option value="11:30">11:30 AM</option>
-                      <option value="12:00">12:00 PM</option>
-                      <option value="12:30">12:30 PM</option>
-                      <option value="13:00">01:00 PM</option>
-                      <option value="13:30">01:30 PM</option>
-                      <option value="14:00">02:00 PM</option>
-                      <option value="14:30">02:30 PM</option>
-                      <option value="15:00">03:00 PM</option>
-                      <option value="15:30">03:30 PM</option>
-                      <option value="16:00">04:00 PM</option>
-                      <option value="16:30">04:30 PM</option>
-                      <option value="17:00">05:00 PM</option>
-                      <option value="17:30">05:30 PM</option>
-                      <option value="18:00">06:00 PM</option>
-                      <option value="18:30">06:30 PM</option>
-                      <option value="19:00">07:00 PM</option>
-                      <option value="19:30">07:30 PM</option>
-                    </select>
-                  </div>
-                </div>
-                  <div class="form-group">
-                    <label><i class="fas fa-credit-card"></i> Método de Pago</label>
-                    <div class="payment-options">
-                      <label class="payment-option-card active" id="pay-local-label">
-                        <input type="radio" name="metodo_pago" value="local" checked>
-                        <div class="payment-card-content">
-                          <i class="fas fa-store"></i>
-                          <div class="payment-text">
-                            <strong>Pagar al llegar</strong>
-                            <span>Paga en el local (efectivo/tarjeta)</span>
-                          </div>
-                        </div>
-                      </label>
-                      <label class="payment-option-card" id="pay-online-label">
-                        <input type="radio" name="metodo_pago" value="online">
-                        <div class="payment-card-content">
-                          <i class="fas fa-globe"></i>
-                          <div class="payment-text">
-                            <strong>Pagar en línea</strong>
-                            <span>Simula pago online seguro ahora</span>
-                          </div>
-                        </div>
-                      </label>
+              <div class="form-group">
+                <label><i class="fas fa-credit-card"></i> Método de Pago</label>
+                <div class="payment-options">
+                  <label class="payment-option-card active" id="pay-local-label">
+                    <input type="radio" name="metodo_pago" value="local" checked>
+                    <div class="payment-card-content">
+                      <i class="fas fa-store"></i>
+                      <div class="payment-text">
+                        <strong>Pagar al llegar</strong>
+                        <span>Paga en el local (efectivo/tarjeta)</span>
+                      </div>
                     </div>
-                  </div>
-                  <div class="form-group">
-                    <label for="booking-notes"
-                      ><i class="fas fa-comment"></i> Notas adicionales
-                      (Opcional)</label
-                    >
-                    <textarea
-                      id="booking-notes"
-                      name="notas"
-                      rows="3"
-                      placeholder="¿Algún detalle especial que debamos saber?"
-                    ></textarea>
-                  </div>
-                <!-- Booking Summary -->
-                <div id="booking-summary" class="booking-summary">
-                  <h4><i class="fas fa-receipt"></i> Resumen de tu Cita</h4>
-                  <div class="summary-details" id="summary-details"></div>
+                  </label>
+                  <label class="payment-option-card" id="pay-online-label">
+                    <input type="radio" name="metodo_pago" value="online">
+                    <div class="payment-card-content">
+                      <i class="fas fa-globe"></i>
+                      <div class="payment-text">
+                        <strong>Pagar en línea</strong>
+                        <span>Simula pago online seguro ahora</span>
+                      </div>
+                    </div>
+                  </label>
                 </div>
+              </div>
+              <div class="form-group">
+                <label for="booking-notes"><i class="fas fa-comment"></i> Notas adicionales
+                  (Opcional)</label>
+                <textarea id="booking-notes" name="notas" rows="3"
+                  placeholder="¿Algún detalle especial que debamos saber?"></textarea>
+              </div>
+              <!-- Booking Summary -->
+              <div id="booking-summary" class="booking-summary">
+                <h4><i class="fas fa-receipt"></i> Resumen de tu Cita</h4>
+                <div class="summary-details" id="summary-details"></div>
+              </div>
 
               <div class="form-actions">
-                <button
-                  type="button"
-                  class="btn btn-outline btn-prev hidden"
-                  id="btn-prev"
-                >
+                <button type="button" class="btn btn-outline btn-prev hidden" id="btn-prev">
                   <i class="fas fa-arrow-left"></i> Anterior
                 </button>
-                <button
-                  type="button"
-                  class="btn btn-primary btn-next"
-                  id="btn-next"
-                >
+                <button type="button" class="btn btn-primary btn-next" id="btn-next">
                   Siguiente <i class="fas fa-arrow-right"></i>
                 </button>
-                <button
-                  type="submit"
-                  class="btn btn-primary btn-submit hidden"
-                  id="btn-submit"
-                >
+                <button type="submit" class="btn btn-primary btn-submit hidden" id="btn-submit">
                   <i class="fas fa-check"></i> Confirmar Reserva
                 </button>
               </div>
-            </form>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Success Modal -->
-    <div class="modal-overlay" id="success-modal">
-      <div class="modal-content glass-card">
-        <div class="modal-icon">
-          <i class="fas fa-check-circle"></i>
-        </div>
-        <h3>¡Reserva Confirmada!</h3>
-        <p>
-          Tu cita ha sido agendada exitosamente. Te enviaremos una confirmación
-          pronto.
-        </p>
-        <div id="modal-summary" class="modal-summary"></div>
-        <button class="btn btn-primary" id="modal-close">Aceptar</button>
-      </div>
-    </div>
-
-    <!-- Footer -->
-    <footer class="footer">
-      <div class="container">
-        <div class="footer-grid">
-          <div class="footer-brand">
-            <a href="#inicio" class="nav-logo">
-              <span class="logo-icon">✂</span>
-              <span class="logo-text"
-                >BARBERÍA<span class="logo-accent">ELITE</span></span
-              >
-            </a>
-            <p>
-              Donde el estilo se convierte en arte. Más de 8 años transformando
-              looks y superando expectativas.
-            </p>
-            <div class="footer-social">
-              <a href="#" aria-label="Facebook"
-                ><i class="fab fa-facebook-f"></i
-              ></a>
-              <a href="#" aria-label="Instagram"
-                ><i class="fab fa-instagram"></i
-              ></a>
-              <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
-              <a href="#" aria-label="WhatsApp"
-                ><i class="fab fa-whatsapp"></i
-              ></a>
             </div>
-          </div>
-          <div class="footer-links">
-            <h4>Enlaces</h4>
-            <ul>
-              <li><a href="#inicio">Inicio</a></li>
-              <li><a href="#cortes">Cortes</a></li>
-              <li><a href="#barberos">Barberos</a></li>
-              <li><a href="#nosotros">Nosotros</a></li>
-              <li><a href="#reservar">Reservar</a></li>
-            </ul>
-          </div>
-          <div class="footer-contact">
-            <h4>Contacto</h4>
-            <ul>
-              <li>
-                <i class="fas fa-map-marker-alt"></i> Calle Principal #123,
-                Centro
-              </li>
-              <li><i class="fas fa-phone-alt"></i> +1 (234) 567-8900</li>
-              <li><i class="fas fa-envelope"></i> info@barberiaelite.com</li>
-            </ul>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <p>&copy; 2026 Barbería Elite. Todos los derechos reservados.</p>
+          </form>
         </div>
       </div>
-    </footer>
+    </div>
+  </div>
 
-    <script src="script.js"></script>
-  </body>
+  <!-- Success Modal -->
+  <div class="modal-overlay" id="success-modal">
+    <div class="modal-content glass-card">
+      <div class="modal-icon">
+        <i class="fas fa-check-circle"></i>
+      </div>
+      <h3>¡Reserva Confirmada!</h3>
+      <p>
+        Tu cita ha sido agendada exitosamente. Te enviaremos una confirmación
+        pronto.
+      </p>
+      <div id="modal-summary" class="modal-summary"></div>
+      <button class="btn btn-primary" id="modal-close">Aceptar</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="nav-logo">
+            <span class="logo-icon">✂</span>
+            <span class="logo-text">BARBERÍA<span class="logo-accent">ELITE</span></span>
+          </a>
+          <p>
+            Donde el estilo se convierte en arte. Más de 8 años transformando
+            looks y superando expectativas.
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Enlaces</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#cortes">Cortes</a></li>
+            <li><a href="#barberos">Barberos</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#reservar">Reservar</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contacto</h4>
+          <ul>
+            <li>
+              <i class="fas fa-map-marker-alt"></i> Calle Principal #123,
+              Centro
+            </li>
+            <li><i class="fas fa-phone-alt"></i> +1 (234) 567-8900</li>
+            <li><i class="fas fa-envelope"></i> info@barberiaelite.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Barbería Elite. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
 </html>
